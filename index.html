@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183d38"><title>纸间童话 · 互动立体书</title>
+  <link rel="icon" href="art/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-book" viewBox="0 0 32 32"><path d="M3 9.5c5-1.4 9-.7 13 2.2 4-2.9 8-3.6 13-2.2v15c-4.6-.9-9 .1-13 2.7-4-2.6-8.4-3.6-13-2.7z M16 12v15 M6 6.3c3.2-.4 6.4.5 9.9 3 3.5-2.5 6.8-3.4 10-3"/></symbol>
+  <symbol id="i-index" viewBox="0 0 24 24"><path d="M7 6h13M7 12h13M7 18h13M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 .8 6.3M4 4v6h6"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M3 7.5h4l1.7-2.8h6.6L17 7.5h4v12H3z"/><circle cx="12" cy="13.2" r="3.6"/></symbol>
+  <symbol id="i-silent" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6m0-6-5 6"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8c2 2 2 6 0 8M19 5c4 4 4 10 0 14"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 5 7 12l7.5 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7.5 7-7.5 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6a1.6 1.6 0 0 1 3.2 0v5.5-2a1.5 1.5 0 0 1 3 0v2-1a1.5 1.5 0 0 1 3 0v1a1.4 1.4 0 0 1 2.8.3V15c0 4-2.2 6-5.8 6h-1.8c-2 0-3.1-.8-4.3-2.2l-3.6-4.4a1.5 1.5 0 0 1 2.1-2.2l1.4 1.1"/></symbol>
+</defs></svg>
+<main class="reader">
+  <header class="mast">
+    <div class="brand"><span class="brand-mark"><svg><use href="#i-book"/></svg></span><div><strong>纸间童话</strong><span class="brand-type">互动立体书</span></div></div>
+    <div class="tools">
+      <button id="audio" class="icon-btn" aria-label="打开翻页声" aria-pressed="false" title="翻页声"><svg><use href="#i-silent"/></svg></button>
+      <button id="photo" class="icon-btn" aria-label="保存当前书页为 PNG" title="保存当前书页为 PNG" disabled><svg><use href="#i-photo"/></svg></button>
+      <button id="reset" class="contents-btn" aria-label="复位视角" title="复位视角（R）"><svg><use href="#i-reset"/></svg><span>复位视角</span></button>
+      <span class="divider"></span><button id="contents" class="contents-btn" aria-haspopup="dialog"><svg><use href="#i-index"/></svg>目录</button>
+    </div>
+  </header>
+  <section class="stage" aria-label="立体书舞台">
+    <canvas id="world" tabindex="0" aria-label="三维立体书。点纸偶互动，拖动书页外沿翻页，拖动桌面转动视角，滚轮或双指缩放。"></canvas>
+    <div id="loading" role="status"><svg><use href="#i-book"/></svg><span>正在展开书页</span><progress value="0" max="1"></progress></div>
+    <div id="error" hidden role="alert"></div>
+  </section>
+  <section class="reading" aria-label="当前章节">
+    <div class="chapter-line"><i></i><span id="chapter-num">第一章</span><span id="original" lang="fr">Le Petit Prince</span></div>
+    <h1 id="story-name">小王子</h1>
+    <p id="subtitle">B-612 的落日</p>
+    <div id="actions" aria-label="本页纸机关"></div>
+  </section>
+  <footer class="folio">
+    <section class="interaction">
+      <p id="caption"></p>
+    </section>
+    <nav class="turner" aria-label="翻页">
+      <div class="turn-head"><span>拖住页角翻书</span><output id="count" for="scrub">01 <em>/</em> 05</output></div>
+      <div class="turn-row"><button class="round" id="prev" aria-label="上一页" disabled><svg><use href="#i-prev"/></svg></button>
+      <div class="rail"><div class="stops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><input id="scrub" type="range" min="0" max="4" step=".01" value="0" aria-label="拖动翻页"></div>
+      <button class="round" id="next" aria-label="下一页"><svg><use href="#i-next"/></svg></button></div>
+    </nav>
+  </footer>
+  <p id="status" class="sr" aria-live="polite"></p>
+</main>
+<dialog id="menu" aria-labelledby="menu-title"><div class="menu-head"><h2 id="menu-title">故事目录</h2><button id="close" class="icon-btn" aria-label="关闭目录"><svg><use href="#i-close"/></svg></button></div><div id="chapters"></div></dialog>
+<script>
+if(location.protocol==='file:'){document.getElementById('loading').hidden=true;const e=document.getElementById('error');e.hidden=false;e.textContent='请双击项目目录里的「启动童话书.cmd」，从本地服务器打开立体书。';}
+</script>
+<script type="module" src="src/reader.js"></script>
+</body></html>

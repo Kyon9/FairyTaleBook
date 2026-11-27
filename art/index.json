@@ -1,0 +1,707 @@
+{
+  "coordinates": "Normalized [x,y], origin top left. pivot is the suggested rotation origin. anchors are visual attachment points.",
+  "assets": [
+    {
+      "id": "prince-chair",
+      "label": "小王子 · 坐椅侧身",
+      "file": "01-小王子-prince-chair.png",
+      "type": "cutout",
+      "width": 467,
+      "height": 481,
+      "pivot": [
+        0.5,
+        0.9896
+      ],
+      "anchors": {
+        "seat": [
+          0.4925,
+          0.8711
+        ]
+      }
+    },
+    {
+      "id": "prince-sunset",
+      "label": "小王子 · 看落日背影",
+      "file": "01-小王子-prince-sunset.png",
+      "type": "cutout",
+      "width": 465,
+      "height": 469,
+      "pivot": [
+        0.5,
+        0.9893
+      ]
+    },
+    {
+      "id": "white-bird",
+      "label": "白色纸鸟",
+      "file": "01-小王子-white-bird.png",
+      "type": "cutout",
+      "width": 433,
+      "height": 414,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "fox",
+      "label": "狐狸背影",
+      "file": "01-小王子-fox.png",
+      "type": "cutout",
+      "width": 441,
+      "height": 487,
+      "pivot": [
+        0.5,
+        0.9897
+      ]
+    },
+    {
+      "id": "chair",
+      "label": "空椅",
+      "file": "01-小王子-chair.png",
+      "type": "cutout",
+      "width": 362,
+      "height": 477,
+      "pivot": [
+        0.5,
+        0.9895
+      ],
+      "anchors": {
+        "seat": [
+          0.4751,
+          0.4277
+        ]
+      }
+    },
+    {
+      "id": "rose-cloche",
+      "label": "罩中玫瑰",
+      "file": "01-小王子-rose-cloche.png",
+      "type": "cutout",
+      "width": 333,
+      "height": 481,
+      "pivot": [
+        0.5,
+        0.9896
+      ]
+    },
+    {
+      "id": "baobab",
+      "label": "猴面包树",
+      "file": "01-小王子-baobab.png",
+      "type": "cutout",
+      "width": 488,
+      "height": 482,
+      "pivot": [
+        0.5,
+        0.9896
+      ]
+    },
+    {
+      "id": "arbor-rib",
+      "label": "玫瑰拱架",
+      "file": "01-小王子-arbor-rib.png",
+      "type": "cutout",
+      "width": 473,
+      "height": 480,
+      "pivot": [
+        0.5,
+        0.9896
+      ]
+    },
+    {
+      "id": "arbor-vine",
+      "label": "纵向藤枝",
+      "file": "01-小王子-arbor-vine.png",
+      "type": "cutout",
+      "width": 505,
+      "height": 164,
+      "pivot": [
+        0.5,
+        0.9695
+      ]
+    },
+    {
+      "id": "arbor-rose",
+      "label": "拱廊花冠",
+      "file": "01-小王子-arbor-rose.png",
+      "type": "cutout",
+      "width": 449,
+      "height": 371,
+      "pivot": [
+        0.5,
+        0.9865
+      ]
+    },
+    {
+      "id": "star",
+      "label": "垂挂星星",
+      "file": "01-小王子-star.png",
+      "type": "cutout",
+      "width": 303,
+      "height": 450,
+      "pivot": [
+        0.5,
+        0.015
+      ]
+    },
+    {
+      "id": "disc",
+      "label": "垂挂圆片",
+      "file": "01-小王子-disc.png",
+      "type": "cutout",
+      "width": 211,
+      "height": 446,
+      "pivot": [
+        0.5,
+        0.015
+      ]
+    },
+    {
+      "id": "father",
+      "label": "父亲、扶手椅和脚凳",
+      "file": "02-父与子-father.png",
+      "type": "cutout",
+      "width": 536,
+      "height": 500,
+      "pivot": [
+        0.5,
+        0.99
+      ],
+      "anchors": {
+        "mouth": [
+          0.4104,
+          0.214
+        ]
+      }
+    },
+    {
+      "id": "son-jump",
+      "label": "孩子 · 跳跃",
+      "file": "02-父与子-son-jump.png",
+      "type": "cutout",
+      "width": 315,
+      "height": 489,
+      "pivot": [
+        0.5,
+        0.9898
+      ]
+    },
+    {
+      "id": "son-stand",
+      "label": "孩子 · 站立",
+      "file": "02-父与子-son-stand.png",
+      "type": "cutout",
+      "width": 263,
+      "height": 498,
+      "pivot": [
+        0.5,
+        0.99
+      ]
+    },
+    {
+      "id": "smoke-ring",
+      "label": "空心烟圈",
+      "file": "02-父与子-smoke-ring.png",
+      "type": "cutout",
+      "width": 323,
+      "height": 503,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "hatter",
+      "label": "帽匠",
+      "file": "03-爱丽丝-hatter.png",
+      "type": "cutout",
+      "width": 484,
+      "height": 567,
+      "pivot": [
+        0.5,
+        0.9912
+      ]
+    },
+    {
+      "id": "dormouse",
+      "label": "睡鼠",
+      "file": "03-爱丽丝-dormouse.png",
+      "type": "cutout",
+      "width": 445,
+      "height": 401,
+      "pivot": [
+        0.5,
+        0.9875
+      ]
+    },
+    {
+      "id": "march-hare",
+      "label": "三月兔",
+      "file": "03-爱丽丝-march-hare.png",
+      "type": "cutout",
+      "width": 464,
+      "height": 603,
+      "pivot": [
+        0.5,
+        0.9917
+      ]
+    },
+    {
+      "id": "alice",
+      "label": "爱丽丝",
+      "file": "03-爱丽丝-alice.png",
+      "type": "cutout",
+      "width": 500,
+      "height": 643,
+      "pivot": [
+        0.5,
+        0.9922
+      ]
+    },
+    {
+      "id": "wood-chair",
+      "label": "木椅",
+      "file": "03-爱丽丝-wood-chair.png",
+      "type": "cutout",
+      "width": 274,
+      "height": 498,
+      "pivot": [
+        0.5,
+        0.99
+      ]
+    },
+    {
+      "id": "petal-chair",
+      "label": "花瓣椅",
+      "file": "03-爱丽丝-petal-chair.png",
+      "type": "cutout",
+      "width": 412,
+      "height": 508,
+      "pivot": [
+        0.5,
+        0.9902
+      ]
+    },
+    {
+      "id": "teapot",
+      "label": "茶壶",
+      "file": "03-爱丽丝-teapot.png",
+      "type": "cutout",
+      "width": 480,
+      "height": 413,
+      "pivot": [
+        0.5,
+        0.9879
+      ]
+    },
+    {
+      "id": "clean-cup",
+      "label": "干净茶杯",
+      "file": "03-爱丽丝-clean-cup.png",
+      "type": "cutout",
+      "width": 428,
+      "height": 306,
+      "pivot": [
+        0.5,
+        0.9837
+      ]
+    },
+    {
+      "id": "milk-spill",
+      "label": "洒了牛奶的碟子",
+      "file": "03-爱丽丝-milk-spill.png",
+      "type": "cutout",
+      "width": 452,
+      "height": 361,
+      "pivot": [
+        0.5,
+        0.9861
+      ]
+    },
+    {
+      "id": "six-clock",
+      "label": "六点的钟",
+      "file": "03-爱丽丝-six-clock.png",
+      "type": "cutout",
+      "width": 354,
+      "height": 497,
+      "pivot": [
+        0.5,
+        0.9899
+      ]
+    },
+    {
+      "id": "red-knock",
+      "label": "敲门的小红帽",
+      "file": "04-小红帽-red-knock.png",
+      "type": "cutout",
+      "width": 309,
+      "height": 497,
+      "pivot": [
+        0.5,
+        0.9899
+      ]
+    },
+    {
+      "id": "wolf-disguised",
+      "label": "站在门后的狼",
+      "file": "04-小红帽-wolf-disguised.png",
+      "type": "cutout",
+      "width": 257,
+      "height": 503,
+      "pivot": [
+        0.5,
+        0.9901
+      ]
+    },
+    {
+      "id": "wolf-asleep",
+      "label": "吃饱睡着的狼",
+      "file": "04-小红帽-wolf-asleep.png",
+      "type": "cutout",
+      "width": 504,
+      "height": 321,
+      "pivot": [
+        0.5,
+        0.9844
+      ]
+    },
+    {
+      "id": "hunter-rest",
+      "label": "林边的猎人",
+      "file": "04-小红帽-hunter-rest.png",
+      "type": "cutout",
+      "width": 236,
+      "height": 515,
+      "pivot": [
+        0.5,
+        0.9903
+      ]
+    },
+    {
+      "id": "hunter-action",
+      "label": "猎人 · 开枪姿势",
+      "file": "04-小红帽-hunter-action.png",
+      "type": "cutout",
+      "width": 409,
+      "height": 512,
+      "pivot": [
+        0.5,
+        0.9902
+      ],
+      "anchors": {
+        "puff": [
+          0.9609,
+          0.2422
+        ]
+      }
+    },
+    {
+      "id": "reunion",
+      "label": "获救的祖孙",
+      "file": "04-小红帽-reunion.png",
+      "type": "cutout",
+      "width": 421,
+      "height": 518,
+      "pivot": [
+        0.5,
+        0.9903
+      ]
+    },
+    {
+      "id": "fairy",
+      "label": "蓝发仙女",
+      "file": "05-匹诺曹-fairy.png",
+      "type": "cutout",
+      "width": 462,
+      "height": 554,
+      "pivot": [
+        0.5,
+        0.991
+      ]
+    },
+    {
+      "id": "pinocchio",
+      "label": "短鼻匹诺曹",
+      "file": "05-匹诺曹-pinocchio.png",
+      "type": "cutout",
+      "width": 241,
+      "height": 565,
+      "pivot": [
+        0.5,
+        0.9912
+      ],
+      "anchors": {
+        "noseRoot": [
+          0.1618,
+          0.2124
+        ],
+        "pocketLip": [
+          0.4896,
+          0.5221
+        ]
+      }
+    },
+    {
+      "id": "nose",
+      "label": "伸缩鼻子",
+      "file": "05-匹诺曹-nose.png",
+      "type": "cutout",
+      "width": 465,
+      "height": 52,
+      "pivot": [
+        0.985,
+        0.5
+      ]
+    },
+    {
+      "id": "coins",
+      "label": "四枚金币",
+      "file": "05-匹诺曹-coins.png",
+      "type": "cutout",
+      "width": 468,
+      "height": 205,
+      "pivot": [
+        0.5,
+        0.9756
+      ]
+    },
+    {
+      "id": "pocket",
+      "label": "口袋前片",
+      "file": "05-匹诺曹-pocket.png",
+      "type": "cutout",
+      "width": 392,
+      "height": 314,
+      "pivot": [
+        0.5,
+        0.9841
+      ]
+    },
+    {
+      "id": "blank-tab",
+      "label": "空白纸签",
+      "file": "05-匹诺曹-blank-tab.png",
+      "type": "cutout",
+      "width": 498,
+      "height": 159,
+      "pivot": [
+        0.5,
+        0.9686
+      ]
+    },
+    {
+      "id": "tea-table",
+      "label": "长茶桌",
+      "file": "03-爱丽丝-tea-table.png",
+      "type": "cutout",
+      "width": 1471,
+      "height": 312,
+      "pivot": [
+        0.5,
+        0.984
+      ]
+    },
+    {
+      "id": "table-left",
+      "label": "长茶桌 · 左半",
+      "file": "03-爱丽丝-table-left.png",
+      "type": "fold-half",
+      "width": 735,
+      "height": 312
+    },
+    {
+      "id": "table-right",
+      "label": "长茶桌 · 右半",
+      "file": "03-爱丽丝-table-right.png",
+      "type": "fold-half",
+      "width": 736,
+      "height": 312
+    },
+    {
+      "id": "door",
+      "label": "木门扇",
+      "file": "04-小红帽-door.png",
+      "type": "cutout",
+      "width": 258,
+      "height": 418,
+      "pivot": [
+        0.97,
+        0.5
+      ]
+    },
+    {
+      "id": "bed",
+      "label": "拼布床",
+      "file": "04-小红帽-bed.png",
+      "type": "cutout",
+      "width": 465,
+      "height": 370,
+      "pivot": [
+        0.5,
+        0.9865
+      ]
+    },
+    {
+      "id": "riddle-card",
+      "label": "乌鸦谜语卡",
+      "file": "03-爱丽丝-riddle-card.png",
+      "type": "cutout",
+      "width": 299,
+      "height": 234,
+      "pivot": [
+        0.5,
+        0.9786
+      ]
+    },
+    {
+      "id": "paper-puff",
+      "label": "纸花",
+      "file": "04-小红帽-paper-puff.png",
+      "type": "cutout",
+      "width": 287,
+      "height": 265,
+      "pivot": [
+        0.5,
+        0.9811
+      ]
+    },
+    {
+      "id": "page-left",
+      "label": "左页无人布景",
+      "file": "01-小王子-page-left.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-right",
+      "label": "右页无人布景",
+      "file": "01-小王子-page-right.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-left",
+      "label": "左页无人布景",
+      "file": "02-父与子-page-left.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-right",
+      "label": "右页无人布景",
+      "file": "02-父与子-page-right.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-left",
+      "label": "左页无人布景",
+      "file": "03-爱丽丝-page-left.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-right",
+      "label": "右页无人布景",
+      "file": "03-爱丽丝-page-right.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-left",
+      "label": "左页无人布景",
+      "file": "04-小红帽-page-left.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-right",
+      "label": "右页无人布景",
+      "file": "04-小红帽-page-right.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-left",
+      "label": "左页无人布景",
+      "file": "05-匹诺曹-page-left.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "page-right",
+      "label": "右页无人布景",
+      "file": "05-匹诺曹-page-right.png",
+      "type": "page",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "ivory",
+      "label": "书页纸纹",
+      "file": "00-通用纸材-ivory.png",
+      "type": "material",
+      "width": 615,
+      "height": 615
+    },
+    {
+      "id": "kraft",
+      "label": "纸偶背面与折撑",
+      "file": "00-通用纸材-kraft.png",
+      "type": "material",
+      "width": 615,
+      "height": 615
+    },
+    {
+      "id": "linen",
+      "label": "封面布纹",
+      "file": "00-通用纸材-linen.png",
+      "type": "material",
+      "width": 615,
+      "height": 615
+    },
+    {
+      "id": "edges",
+      "label": "书口层纹",
+      "file": "00-通用纸材-edges.png",
+      "type": "material",
+      "width": 615,
+      "height": 615
+    },
+    {
+      "id": "question",
+      "label": "那四枚金币呢？",
+      "file": "05-匹诺曹-question.png",
+      "type": "paper-label",
+      "width": 498,
+      "height": 159
+    },
+    {
+      "id": "answer-truth",
+      "label": "还在我的口袋里。",
+      "file": "05-匹诺曹-answer-truth.png",
+      "type": "paper-label",
+      "width": 498,
+      "height": 159
+    },
+    {
+      "id": "answer-lie",
+      "label": "我把它们丢在树林里了。",
+      "file": "05-匹诺曹-answer-lie.png",
+      "type": "paper-label",
+      "width": 498,
+      "height": 159
+    }
+  ]
+}
